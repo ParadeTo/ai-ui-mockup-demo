@@ -4,6 +4,7 @@ import { Layout, Menu, Avatar, Dropdown, Badge, theme } from 'antd';
 import {
   DashboardOutlined,
   UserOutlined,
+  ShoppingCartOutlined,
   SettingOutlined,
   MenuFoldOutlined,
   MenuUnfoldOutlined,
@@ -25,6 +26,11 @@ const menuItems: MenuProps['items'] = [
     key: '/users',
     icon: <UserOutlined />,
     label: '用户管理',
+  },
+  {
+    key: '/orders',
+    icon: <ShoppingCartOutlined />,
+    label: '订单管理',
   },
   {
     key: '/settings',

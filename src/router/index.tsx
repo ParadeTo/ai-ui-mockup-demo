@@ -3,6 +3,7 @@ import AdminLayout from '../layouts/AdminLayout';
 import Login from '../pages/Login';
 import Dashboard from '../pages/Dashboard';
 import UserList from '../pages/UserList';
+import OrderList from '../pages/OrderList';
 import Settings from '../pages/Settings';
 
 const router = createBrowserRouter([
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
       {
         path: 'users',
         element: <UserList />,
+      },
+      {
+        path: 'orders',
+        element: <OrderList />,
       },
       {
         path: 'settings',
