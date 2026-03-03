@@ -10,6 +10,7 @@ import {
   BellOutlined,
   LogoutOutlined,
   SearchOutlined,
+  AppstoreOutlined,
 } from '@ant-design/icons';
 import type { MenuProps } from 'antd';
 
@@ -91,31 +92,47 @@ export default function AdminLayout() {
         >
           <div
             style={{
-              width: 32,
-              height: 32,
-              borderRadius: 8,
-              background: 'linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%)',
+              width: 40,
+              height: 40,
+              borderRadius: 12,
+              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              fontFamily: 'var(--font-heading)',
-              fontWeight: 800,
-              fontSize: 16,
-              color: '#fff',
               flexShrink: 0,
+              boxShadow: '0 4px 12px rgba(102, 126, 234, 0.3), 0 2px 4px rgba(0, 0, 0, 0.2)',
+              position: 'relative',
+              overflow: 'hidden',
             }}
           >
-            A
+            <div
+              style={{
+                position: 'absolute',
+                inset: 0,
+                background: 'radial-gradient(circle at 30% 30%, rgba(255,255,255,0.2) 0%, transparent 60%)',
+              }}
+            />
+            <AppstoreOutlined
+              style={{
+                fontSize: 22,
+                color: '#fff',
+                position: 'relative',
+                zIndex: 1,
+              }}
+            />
           </div>
           {!collapsed && (
             <span
               style={{
-                marginLeft: 12,
-                fontSize: 17,
+                marginLeft: 14,
+                fontSize: 18,
                 fontWeight: 700,
                 fontFamily: 'var(--font-heading)',
-                color: '#f1f5f9',
-                letterSpacing: '-0.02em',
+                background: 'linear-gradient(135deg, #f1f5f9 0%, #cbd5e1 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+                letterSpacing: '-0.03em',
                 whiteSpace: 'nowrap',
               }}
             >
